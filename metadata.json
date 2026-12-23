@@ -1,0 +1,6 @@
+{
+  "name": "StudyAI",
+  "description": "AI-powered personalized learning and assessment platform with adaptive tutoring, quiz generation, automatic grading, performance analytics, study plans, and voice assistance.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
